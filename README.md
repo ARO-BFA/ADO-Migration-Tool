@@ -14,6 +14,7 @@ The source is never edited or deleted. Destination items receive new IDs.
 - A destination PAT with **Work Items: Read & write**, permission to create/edit
   items and comments, and access to the destination area paths. Normal process
   rules are enforced; administrator/bypass-rules permissions are not required.
+  -test
 
 ## Run
 
