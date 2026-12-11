@@ -6,7 +6,14 @@ The source is never edited or deleted. Destination items receive new IDs.
 
 ## Requirements
 
-No Requirements bitch!
+- Python 3.10+; only the standard library is used.
+- Azure DevOps Services project URLs using `https://dev.azure.com/<org>/<project>`.
+  Use project **names**, not project GUIDs. Azure DevOps Server and legacy
+  `visualstudio.com` URLs are not supported.
+- A source PAT with **Work Items: Read** and access to every source item.
+- A destination PAT with **Work Items: Read & write**, permission to create/edit
+  items and comments, and access to the destination area paths. Normal process
+  rules are enforced; administrator/bypass-rules permissions are not required.
 
 ## Run
 
